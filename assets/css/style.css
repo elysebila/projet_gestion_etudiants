@@ -1,0 +1,26 @@
+body {
+    background-color: #f4f7f6;
+    font-family: Arial, sans-serif;
+}
+
+.login-page {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.page-title {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
